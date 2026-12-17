@@ -2,6 +2,21 @@
 
 هنا بيتجمع كل حاجة: الصوت + الصور + الترجمة = فيديو.
 
+## سكربتات جاهزة في المجلد ده
+
+| السكربت | بيعمل إيه | محتاج إيه |
+|---|---|---|
+| `images_to_video.sh` | يركّب صور على ملف صوت ويطلّع MP4 | FFmpeg |
+| `burn_subtitles.sh` | يحرق ملف SRT على فيديو بخط عربي | FFmpeg + خط عربي (Noto Naskh Arabic) |
+
+```bash
+bash Video_Automation/images_to_video.sh images/ audio/clean.wav output/video.mp4 4
+bash Video_Automation/burn_subtitles.sh output/video.mp4 subs/transcript.srt output/final.mp4
+```
+
+المقاس والـFPS والجودة متغيّرات: `WIDTH=1920 HEIGHT=1080 FPS=30 CRF=20`.
+
+
 ## الأدوات
 
 ### 1) FFmpeg — الأساس اللي كل حاجة بتعتمد عليه

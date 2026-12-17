@@ -2,6 +2,21 @@
 
 الصوت بيتقسم لتلات حاجات: **تحويل نص لصوت (TTS)**، **تفريغ صوت لنص (STT)**، و**تنظيف الصوت**.
 
+## سكربتات جاهزة في المجلد ده
+
+| السكربت | بيعمل إيه | محتاج إيه |
+|---|---|---|
+| `tts.sh` | يحوّل نص لصوت: piper الأول، ولو مش موجود espeak-ng | piper + موديل `.onnx`، أو espeak-ng |
+| `transcribe.sh` | يفرّغ صوت لنص ويطلّع `.txt` + `.srt` | whisper.cpp أو openai-whisper |
+
+```bash
+bash Audio/tts.sh script.txt audio/voice.wav
+bash Audio/transcribe.sh audio/voice.wav ar subs
+```
+
+السكربتين بيفحصوا الأداة الأول، ولو مش متثبتة بيطبعوا أمر التثبيت بالعربي بدل ما يقعوا.
+
+
 ## تحويل النص لصوت (TTS)
 
 ### 1) piper1-gpl — الأسرع والأخف
