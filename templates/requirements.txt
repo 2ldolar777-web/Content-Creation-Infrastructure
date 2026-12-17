@@ -1,0 +1,25 @@
+# كل الحزم دي مجانية ومفتوحة المصدر — مفيش أي حاجة مدفوعة.
+# تثبيت:  pip install -r requirements.txt
+
+# Scripts
+gpt-researcher
+knowledge-storm
+markitdown[all]
+youtube-transcript-api
+unstructured[all-docs]
+
+# Audio
+piper-tts
+openai-whisper
+pedalboard
+sherpa-onnx
+
+# Visuals
+rembg[cpu,cli]
+opencv-python
+easyocr
+
+# Video_Automation
+moviepy
+yt-dlp
+argostranslate
