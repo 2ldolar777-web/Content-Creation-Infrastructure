@@ -19,13 +19,38 @@ FPS = 30
 CROSSFADE = 0.4
 
 
-def main() -> None:
-    names = sorted(
-        f for f in os.listdir(IMAGES_DIR)
-        if f.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
+def image_names(directory: str) -> list:
+    return sorted(
+        name for name in os.listdir(directory)
+        if os.path.isfile(os.path.join(directory, name))
+        and name.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))
     )
+
+
+def select_images_dir(images_dir: str) -> str:
+    """استخدم nobg فقط لما عدد الصور فيها يطابق مجموعة الصور الأصلية بالكامل."""
+    nobg = os.path.join(images_dir, "nobg")
+    original_count = len(image_names(images_dir)) if os.path.isdir(images_dir) else 0
+    nobg_count = sum(
+        os.path.isfile(os.path.join(nobg, name)) and name.lower().endswith(".png")
+        for name in os.listdir(nobg)
+    ) if os.path.isdir(nobg) else 0
+    if os.path.isdir(nobg) and nobg_count == original_count and original_count > 0:
+        print("باستخدام الصور من غير خلفية:", nobg)
+        return nobg
+    if os.path.isdir(nobg) and nobg_count != original_count:
+        print(
+            f"تحذير: {nobg} فيها {nobg_count} صورة، والمجلد الأصلي فيه "
+            f"{original_count} صورة. هستخدم المجلد الأصلي عشان المجموعة مش كاملة."
+        )
+    return images_dir
+
+
+def main() -> None:
+    images_dir = select_images_dir(IMAGES_DIR)
+    names = image_names(images_dir)
     if not names:
-        raise SystemExit(f"مفيش صور في {IMAGES_DIR}")
+        raise SystemExit(f"مفيش صور في {images_dir}")
 
     if not os.path.exists(AUDIO_FILE):
         raise SystemExit(f"مش لاقي الصوت: {AUDIO_FILE}")
@@ -37,7 +62,7 @@ def main() -> None:
 
     clips = []
     for name in names:
-        path = os.path.join(IMAGES_DIR, name)
+        path = os.path.join(images_dir, name)
         clip = (
             ImageClip(path)
             .with_duration(per_image)
