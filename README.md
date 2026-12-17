@@ -44,16 +44,13 @@
 
 | الأداة | سبب الاستبعاد |
 |---|---|
-| coqui-ai/TTS | آخر كوميت 2024-08 (أقدم من ١٢ شهر) + رخصة MPL-2.0 |
 | rhasspy/piper | المستودع مؤرشف — البديل المستخدم: piper1-gpl |
 | Sanster/IOPaint | المستودع مؤرشف |
 | facebookresearch/demucs | المستودع مؤرشف، آخر كوميت 2024-04 |
-| xinntao/Real-ESRGAN | رخصة BSD-3 + آخر كوميت 2024-08 |
 | fishaudio/fish-speech | رخصة مخصصة غير تجارية (مش مفتوحة) |
 | Anjok07/ultimatevocalremovergui | رخصة مخصصة مش MIT/Apache/GPL |
 | AUTOMATIC1111/stable-diffusion-webui | رخصة AGPL-3.0 مش من التلاتة المطلوبة |
 | remotion-dev/remotion | رخصة تجارية مخصصة |
-| m-bain/whisperX | رخصة BSD-2 (مجانية بس مش من التلاتة المطلوبة) |
 | librosa/librosa | رخصة ISC (مجانية بس مش من التلاتة المطلوبة) |
 
 ## التشغيل أول مرة

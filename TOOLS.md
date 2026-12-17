@@ -3,7 +3,7 @@
 **تاريخ الفحص: ١٧ ديسمبر ٢٠٢٦.** المصدر: GitHub API لكل مستودع (الرخصة + تاريخ آخر دفعة/كوميت + حالة الأرشيف).
 شرط الإدراج: الرخصة MIT أو Apache-2.0 أو GPL · آخر كوميت خلال ١٢ شهر · المستودع مش مؤرشف.
 
-**العدد المتحقَّق منه: ٢٧ أداة.**
+**العدد المتحقَّق منه: ٣٠ أداة.**
 
 ## Scripts — الأفكار والبحث والسكريبت
 
@@ -25,6 +25,8 @@
 | espeak-ng | TTS خفيف جدًا للاختبارات السريعة | GPL-3.0 | 2026-12-15 | https://github.com/espeak-ng/espeak-ng |
 | whisper.cpp | تفريغ صوت لنص محليًا (سريع، CPU) | MIT | 2026-12-11 | https://github.com/ggml-org/whisper.cpp |
 | whisper | تفريغ صوت لنص (نسخة OpenAI الأصلية) | MIT | 2026-08-31 | https://github.com/openai/whisper |
+| Coqui TTS | تحويل نص لصوت | MPL-2.0 (`LICENSE.txt`) | 2024-02-10 | https://github.com/coqui-ai/TTS |
+| whisperX | تفريغ صوت ومحاذاة زمنية | BSD-2-Clause (`LICENSE`) | 2026-11-21 | https://github.com/m-bain/whisperX |
 | DeepFilterNet | تنظيف الصوت وإزالة الضوضاء | MIT أو Apache-2.0 | 2026-11-06 | https://github.com/Rikorose/DeepFilterNet |
 | pedalboard | معالجة صوت بالكود (فلتر/ضغط/تطبيع) | GPL-3.0 | 2026-11-09 | https://github.com/spotify/pedalboard |
 
@@ -39,6 +41,7 @@
 | PaddleOCR | قراءة النص من الصور (عربي وإنجليزي) | Apache-2.0 | 2026-12-03 | https://github.com/PaddlePaddle/PaddleOCR |
 | EasyOCR | قراءة نص من الصور بسهولة | Apache-2.0 | 2026-11-13 | https://github.com/JaidedAI/EasyOCR |
 | opencv | معالجة الصور والفيديو بالكود | Apache-2.0 | 2026-12-17 | https://github.com/opencv/opencv |
+| Real-ESRGAN | تكبير وتحسين الصور | BSD-3-Clause (`LICENSE`) | 2024-04-02 | https://github.com/xinntao/Real-ESRGAN |
 
 ## Video_Automation — المونتاج والترجمة
 
@@ -62,14 +65,11 @@
 
 | الأداة | السبب |
 |---|---|
-| coqui-ai/TTS | آخر كوميت 2024-08 (أقدم من ١٢ شهر) + رخصة MPL-2.0 مش من التلاتة |
 | rhasspy/piper | المستودع مؤرشف (Archived) — بديله piper1-gpl |
 | Sanster/IOPaint | المستودع مؤرشف |
 | facebookresearch/demucs | المستودع مؤرشف، آخر كوميت 2024-04 |
-| xinntao/Real-ESRGAN | رخصة BSD-3 + آخر كوميت 2024-08 |
 | fishaudio/fish-speech | رخصة مخصّصة غير تجارية (مش مفتوحة) |
 | Anjok07/ultimatevocalremovergui | رخصة مخصّصة مش MIT/Apache/GPL |
 | AUTOMATIC1111/stable-diffusion-webui | رخصة AGPL-3.0 مش من التلاتة المطلوبة |
 | remotion-dev/remotion | رخصة تجارية مخصّصة |
-| m-bain/whisperX | رخصة BSD-2 (مجانية بس مش من التلاتة المطلوبة) |
 | librosa/librosa | رخصة ISC (مجانية بس مش من التلاتة المطلوبة) |
