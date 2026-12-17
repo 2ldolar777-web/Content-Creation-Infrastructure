@@ -66,3 +66,30 @@ pip install opencv-python
 ## ملاحظات
 - **مفيش موديلات ولا صور جوه المستودع.** المخرجات في `output/` ومستثناة.
 - التوليد بيستهلك وقت ومعالج؛ ابدأ بمقاس صغير وبعدين كبّر.
+
+<!-- BEGIN GENERATED:table -->
+
+## كل أدوات المجلد (مولّد من `data/tools.json`)
+
+**١٤ أداة** — كلها مقيسة من GitHub API في `2026-12-17T20:19:37Z`.
+
+| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |
+|---|---|---|---|---|
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | توليد صور بمخططات (الأقوى والمجاني) | `GPL-3.0` · `LICENSE` | 2026-12-17 | 151758 |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | توليد وتعديل صور بواجهة أسهل | `Apache-2.0` · `LICENSE` | 2026-12-17 | 29372 |
+| [rembg](https://github.com/danielgatis/rembg) | إزالة خلفية الصور | `MIT` · `LICENSE.txt` | 2026-12-17 | 26239 |
+| [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | تكبير وتحسين الصور بسلسلة خطوات | `GPL-3.0` · `LICENSE` | 2026-11-02 | 6239 |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | قراءة النص من الصور (عربي وإنجليزي) | `Apache-2.0` · `LICENSE` | 2026-12-03 | 94616 |
+| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | قراءة نص من الصور بتثبيت سهل | `Apache-2.0` · `LICENSE` | 2026-11-13 | 30228 |
+| [opencv](https://github.com/opencv/opencv) | معالجة صور وفيديو بالكود | `Apache-2.0` · `LICENSE` | 2026-12-17 | 92082 |
+| [diffusers](https://github.com/huggingface/diffusers) | مكتبة موديلات انتشار ببايثون | `Apache-2.0` · `LICENSE` | 2026-12-17 | 35122 |
+| [upscayl](https://github.com/upscayl/upscayl) | تكبير الصور بواجهة جاهزة | `AGPL-3.0` · `LICENSE` | 2026-03-27 | 54475 |
+| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | تحويل ودفعات صور من سطر الأوامر | غير مصنّفة آليًا · `LICENSE` (ImageMagick License) | 2026-12-17 | 18108 |
+| [libvips](https://github.com/libvips/libvips) | معالجة صور سريعة بذاكرة قليلة | `LGPL-2.1` · `LICENSE` | 2026-12-17 | 11899 |
+| [Pillow](https://github.com/python-pillow/Pillow) | قص وتحجيم وتحويل صيغ الصور | غير مصنّفة آليًا · `LICENSE` (The Python Imaging Library (PIL) is) | 2026-12-17 | 14088 |
+| [tesseract](https://github.com/tesseract-ocr/tesseract) | OCR الكلاسيكي السريع | `Apache-2.0` · `LICENSE` | 2026-12-16 | 77961 |
+| [sd-scripts](https://github.com/kohya-ss/sd-scripts) | تدريب LoRA وتخصيص موديلات الصور | `Apache-2.0` · `LICENSE.md` | 2026-11-23 | 7302 |
+
+الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `./verify.sh --only Visuals`.
+
+<!-- END GENERATED:table -->
