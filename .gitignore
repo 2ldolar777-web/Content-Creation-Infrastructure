@@ -1,0 +1,63 @@
+# ===== أسرار ومفاتيح — ممنوع أي حاجة منها تدخل المستودع =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials*
+*credentials*
+*.token
+*token*.txt
+cookie*.txt
+id_rsa*
+
+# ===== باينريز وأوزان موديلات =====
+models/
+*.bin
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.ckpt
+*.safetensors.index.json
+*.mlmodel
+
+# ===== وسائط ومخرجات =====
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+*.7z
+*.tar
+*.gz
+output/
+outputs/
+research/
+tmp/
+cache/
+
+# ===== بايثون =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== نظام وإعدادات محرر =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
