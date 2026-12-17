@@ -2,6 +2,21 @@
 
 هنا بتبدأ كل حاجة: الفكرة، المصادر، والسكريبت. القاعدة الذهبية: **السكريبت بيتكتب من بحث، مش من الذاكرة.**
 
+## سكربتات جاهزة في المجلد ده
+
+| السكربت | بيعمل إيه | محتاج إيه |
+|---|---|---|
+| `script_outline.py` | يجمع فكرة + مادة بحثية في مخطط سكريبت Markdown بتوقيت لكل جزء | Python 3 بس — مفيش أي مكتبة |
+| `yt_transcript.sh` | يسحب نص (transcript) من رابط يوتيوب ويطلّعه `.txt` نضيف | yt-dlp (أو youtube-transcript-api) |
+
+```bash
+python3 Scripts/script_outline.py --idea "فكرة الفيديو" --research research/ --minutes 6
+bash Scripts/yt_transcript.sh "https://www.youtube.com/watch?v=XXXX" ar,en research
+```
+
+كل سكربت فيه `--help` عربي: `bash Scripts/yt_transcript.sh --help`.
+
+
 ## الأدوات
 
 ### 1) gpt-researcher — بحث عميق وتقرير بمصادر
