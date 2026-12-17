@@ -24,12 +24,12 @@
 | [firecrawl](https://github.com/firecrawl/firecrawl) | زحف ويب واستخراج بيانات منظمة | `AGPL-3.0` · `LICENSE` | 2026-12-17 | 221374 |
 | [trafilatura](https://github.com/adbar/trafilatura) | استخراج نص المقال من صفحة ويب | `Apache-2.0` · `LICENSE` | 2026-12-15 | 7349 |
 | [searxng](https://github.com/searxng/searxng) | محرك بحث تجمّعه وتشغّله بنفسك | `AGPL-3.0` · `LICENSE` | 2026-12-16 | 40607 |
-| [litellm](https://github.com/BerriAI/litellm) | واجهة واحدة لكل مزوّدي الموديلات | غير مصنّفة آليًا · `LICENSE` (Portions of this software are licensed as follows:) | 2026-12-17 | 65230 |
+| [litellm](https://github.com/BerriAI/litellm) | واجهة واحدة لكل مزوّدي الموديلات | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (Portions of this software are licensed as follows:) | 2026-12-17 | 65230 |
 | [crewAI](https://github.com/crewAIInc/crewAI) | تنسيق فريق وكلاء على مهمة واحدة | `MIT` · `LICENSE` | 2026-12-17 | 61993 |
 | [docling](https://github.com/docling-project/docling) | تحويل PDF ومستندات لبنية منظمة | `MIT` · `LICENSE` | 2026-12-16 | 72112 |
 | [langchain](https://github.com/langchain-ai/langchain) | بناء سلاسل أدوات وموديلات | `MIT` · `LICENSE` | 2026-12-17 | 150911 |
 | [llama_index](https://github.com/run-llama/llama_index) | فهرسة مستندات والبحث جواها | `MIT` · `LICENSE` | 2026-12-16 | 53285 |
-| [open-webui](https://github.com/open-webui/open-webui) | واجهة ويب للموديلات المحلية | غير مصنّفة آليًا · `LICENSE` (Open WebUI License) | 2026-12-17 | 161361 |
+| [open-webui](https://github.com/open-webui/open-webui) | واجهة ويب للموديلات المحلية | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (Open WebUI License) | 2026-12-17 | 161361 |
 | [gradio](https://github.com/gradio-app/gradio) | واجهة سريعة لأداة بايثون | `Apache-2.0` · `LICENSE` | 2026-12-15 | 44333 |
 | [streamlit](https://github.com/streamlit/streamlit) | لوحة أو واجهة بيانات ببايثون | `Apache-2.0` · `LICENSE` | 2026-12-17 | 46810 |
 | [reader](https://github.com/jina-ai/reader) | تحويل أي رابط لنص نظيف | `Apache-2.0` · `LICENSE` | 2026-12-01 | 12337 |
@@ -45,15 +45,15 @@
 | [espeak-ng](https://github.com/espeak-ng/espeak-ng) | TTS خفيف جدًا للاختبار السريع | `GPL-3.0` · `COPYING` | 2026-12-15 | 7117 |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | تفريغ صوت لنص محليًا على المعالج | `MIT` · `LICENSE` | 2026-12-11 | 56208 |
 | [whisper](https://github.com/openai/whisper) | تفريغ صوت لنص (النسخة الأصلية) | `MIT` · `LICENSE` | 2026-08-31 | 114989 |
-| [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | تنظيف الصوت وإزالة الضوضاء | غير مصنّفة آليًا · `LICENSE` (License) | 2026-11-06 | 5238 |
+| [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | تنظيف الصوت وإزالة الضوضاء | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (License) | 2026-11-06 | 5238 |
 | [pedalboard](https://github.com/spotify/pedalboard) | معالجة صوت بالكود (فلتر/ضغط/تطبيع) | `GPL-3.0` · `LICENSE` | 2026-11-09 | 6569 |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | تفريغ أسرع بنفس الدقة | `MIT` · `LICENSE` | 2026-12-17 | 27573 |
 | [whisperX](https://github.com/m-bain/whisperX) | تفريغ بتوقيت كل كلمة وفصل المتحدثين | `BSD-2-Clause` · `LICENSE` | 2026-11-21 | 26903 |
 | [librosa](https://github.com/librosa/librosa) | تحليل صوت (نغمات وإيقاع وطيف) | `ISC` · `LICENSE.md` | 2026-12-14 | 10190 |
 | [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) | فصل الغنا عن الموسيقى (stems) | `MIT` · `LICENSE` | 2026-12-14 | 1567 |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | فصل المتحدثين عن بعض | `MIT` · `LICENSE` | 2026-12-03 | 10918 |
-| [fish-speech](https://github.com/fishaudio/fish-speech) | توليد صوت واستنساخ نبرة متعدد اللغات | غير مصنّفة آليًا · `LICENSE` (FISH AUDIO COMMUNITY LICENSE AGREEMENT) | 2026-10-29 | 34204 |
-| [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | واجهة جاهزة لفصل الغنا عن الموسيقى | غير مصنّفة آليًا · `LICENSE` (Ultimate Vocal Remover 6) | 2026-12-11 | 28068 |
+| [fish-speech](https://github.com/fishaudio/fish-speech) | توليد صوت واستنساخ نبرة متعدد اللغات | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (FISH AUDIO COMMUNITY LICENSE AGREEMENT) | 2026-10-29 | 34204 |
+| [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | واجهة جاهزة لفصل الغنا عن الموسيقى | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (Ultimate Vocal Remover 6) | 2026-12-11 | 28068 |
 | [silero-vad](https://github.com/snakers4/silero-vad) | اكتشاف الكلام وتقسيم الصوت | `MIT` · `LICENSE` | 2026-11-26 | 10923 |
 | [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) | تفريغ بتوقيتات دقيقة للكلمات | `AGPL-3.0` · `LICENSE` | 2026-09-28 | 2866 |
 
@@ -72,9 +72,9 @@
 | [opencv](https://github.com/opencv/opencv) | معالجة صور وفيديو بالكود | `Apache-2.0` · `LICENSE` | 2026-12-17 | 92082 |
 | [diffusers](https://github.com/huggingface/diffusers) | مكتبة موديلات انتشار ببايثون | `Apache-2.0` · `LICENSE` | 2026-12-17 | 35122 |
 | [upscayl](https://github.com/upscayl/upscayl) | تكبير الصور بواجهة جاهزة | `AGPL-3.0` · `LICENSE` | 2026-03-27 | 54475 |
-| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | تحويل ودفعات صور من سطر الأوامر | غير مصنّفة آليًا · `LICENSE` (ImageMagick License) | 2026-12-17 | 18108 |
+| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | تحويل ودفعات صور من سطر الأوامر | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (ImageMagick License) | 2026-12-17 | 18108 |
 | [libvips](https://github.com/libvips/libvips) | معالجة صور سريعة بذاكرة قليلة | `LGPL-2.1` · `LICENSE` | 2026-12-17 | 11899 |
-| [Pillow](https://github.com/python-pillow/Pillow) | قص وتحجيم وتحويل صيغ الصور | غير مصنّفة آليًا · `LICENSE` (The Python Imaging Library (PIL) is) | 2026-12-17 | 14088 |
+| [Pillow](https://github.com/python-pillow/Pillow) | قص وتحجيم وتحويل صيغ الصور | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (The Python Imaging Library (PIL) is) | 2026-12-17 | 14088 |
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | OCR الكلاسيكي السريع | `Apache-2.0` · `LICENSE` | 2026-12-16 | 77961 |
 | [sd-scripts](https://github.com/kohya-ss/sd-scripts) | تدريب LoRA وتخصيص موديلات الصور | `Apache-2.0` · `LICENSE.md` | 2026-11-23 | 7302 |
 
@@ -84,7 +84,7 @@
 
 | الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |
 |---|---|---|---|---|
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | قص ودمج وضغط وحرق ترجمة | غير مصنّفة آليًا · `LICENSE.md` (License) | 2026-12-17 | 69734 |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | قص ودمج وضغط وحرق ترجمة | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE.md` (License) | 2026-12-17 | 69734 |
 | [moviepy](https://github.com/Zulko/moviepy) | مونتاج بالكود ببايثون | `MIT` · `LICENCE.txt` | 2026-08-26 | 15335 |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | فيديو كامل من فكرة واحدة (مرجع كامل) | `MIT` · `LICENSE` | 2026-12-17 | 149574 |
 | [pyvideotrans](https://github.com/jianchang512/pyvideotrans) | ترجمة ودبلجة فيديو | `GPL-3.0` · `LICENSE` | 2026-12-17 | 20128 |
@@ -94,14 +94,14 @@
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | قص الصمت والوقفات تلقائيًا | `Unlicense` · `LICENSE` | 2026-12-17 | 6483 |
 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | ترجمة ونسخ فيديو بخط واحد | `Apache-2.0` · `LICENSE` | 2026-12-17 | 19677 |
 | [PyAV](https://github.com/PyAV-Org/PyAV) | تحكم كامل في الفيديو من بايثون | `BSD-3-Clause` · `LICENSE.txt` | 2026-12-17 | 3359 |
-| [HandBrake](https://github.com/HandBrake/HandBrake) | تحويل وضغط فيديو بدفعات | غير مصنّفة آليًا · `LICENSE` (HandBrake License) | 2026-12-17 | 25424 |
-| [remotion](https://github.com/remotion-dev/remotion) | فيديو بالكود (React) | غير مصنّفة آليًا · `LICENSE.md` (Remotion License) | 2026-12-17 | 80038 |
+| [HandBrake](https://github.com/HandBrake/HandBrake) | تحويل وضغط فيديو بدفعات | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (HandBrake License) | 2026-12-17 | 25424 |
+| [remotion](https://github.com/remotion-dev/remotion) | فيديو بالكود (React) | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE.md` (Remotion License) | 2026-12-17 | 80038 |
 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | ترجمة self-hosted بواجهة API | `AGPL-3.0` · `LICENSE` | 2026-12-14 | 18062 |
 | [subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | تحرير وترجمة ملفات الترجمة | `MIT` · `LICENSE` | 2026-12-17 | 15368 |
 | [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) | FFmpeg جاهز جوه بايثون | `BSD-2-Clause` · `LICENSE` | 2026-11-26 | 311 |
 | [obs-studio](https://github.com/obsproject/obs-studio) | تسجيل الشاشة والبث | `GPL-2.0` · `COPYING` | 2026-12-16 | 81119 |
 | [MediaInfo](https://github.com/MediaArea/MediaInfo) | قراءة بيانات أي ملف فيديو | `BSD-2-Clause` · `LICENSE` | 2026-12-17 | 2100 |
-| [mpv](https://github.com/mpv-player/mpv) | مشغّل فيديو دقيق للمراجعة | غير مصنّفة آليًا · `LICENSE.GPL` (GNU GENERAL PUBLIC LICENSE) | 2026-12-16 | 38646 |
+| [mpv](https://github.com/mpv-player/mpv) | مشغّل فيديو دقيق للمراجعة | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE.GPL` (GNU GENERAL PUBLIC LICENSE) | 2026-12-16 | 38646 |
 
 ## حقول غير متحققة (باسمها)
 
@@ -140,6 +140,18 @@
 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) | آخر كوميت 2024-09-18T17:46:55Z — أقدم من 365 يوم من تاريخ القياس | Apache-2.0 | 2024-09-18 |
 | [TencentARC/GFPGAN](https://github.com/TencentARC/GFPGAN) | آخر كوميت 2024-04-02T16:39:30Z — أقدم من 365 يوم من تاريخ القياس | غير مصنّفة آليًا | 2024-04-02 |
 | [kkroening/ffmpeg-python](https://github.com/kkroening/ffmpeg-python) | آخر كوميت 2022-07-11T21:03:07Z — أقدم من 365 يوم من تاريخ القياس | Apache-2.0 | 2022-07-11 |
+
+## أدوات برخصة AGPL-3.0 (٥)
+
+**حقيقة موثقة، مش تحذير ولا منع:** AGPL فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. باقي الأدوات في المستودع مش عليها نفس الالتزام.
+
+| الأداة | الرخصة | ملاحظة |
+|---|---|---|
+| [firecrawl](https://github.com/firecrawl/firecrawl) | `AGPL-3.0` · `LICENSE` | AGPL — فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. |
+| [searxng](https://github.com/searxng/searxng) | `AGPL-3.0` · `LICENSE` | AGPL — فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. |
+| [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) | `AGPL-3.0` · `LICENSE` | AGPL — فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. |
+| [upscayl](https://github.com/upscayl/upscayl) | `AGPL-3.0` · `LICENSE` | AGPL — فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. |
+| [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | `AGPL-3.0` · `LICENSE` | AGPL — فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. |
 
 ## تحقّق بنفسك
 

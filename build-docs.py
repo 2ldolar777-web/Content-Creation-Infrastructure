@@ -29,7 +29,7 @@ def lic(t):
     if spdx:
         return f'`{spdx}` · `{f}`'
     hint = clean(t.get('license_file_first_line'))
-    return f'غير مصنّفة آليًا · `{f}`' + (f' ({hint})' if hint else '')
+    return f'ملف رخصة موجود · معرّف SPDX غير متحقق · `{f}`' + (f' ({hint})' if hint else '')
 
 def row(t):
     d = (t['last_commit'] or '')[:10]
@@ -67,6 +67,13 @@ def tools_md():
           '| الأداة | السبب | الرخصة | آخر كوميت |', '|---|---|---|---|']
     for e in excluded:
         L.append(f"| [{e['repo']}]({e['url']}) | {e['exclusion_reason']} | {e['license_spdx'] or 'غير مصنّفة آليًا'} | {(e['last_commit'] or '—')[:10]} |")
+    agpl = [t for t in data['tools'] if t.get('license_note_ar')]
+    if agpl:
+        L += ['', f'## أدوات برخصة AGPL-3.0 ({ar(len(agpl))})', '',
+              '**حقيقة موثقة، مش تحذير ولا منع:** AGPL فيها التزامات إضافية لو اتشغّلت كخدمة شبكة. باقي الأدوات في المستودع مش عليها نفس الالتزام.', '',
+              '| الأداة | الرخصة | ملاحظة |', '|---|---|---|']
+        for t in agpl:
+            L.append(f"| [{t['repo'].split('/')[-1]}]({t['url']}) | `{t['license_spdx']}` · `{t['license_file']}` | {t['license_note_ar']} |")
     L += ['', '## تحقّق بنفسك', '',
           '```bash', './verify.sh            # يقيس كل أداة تاني من GitHub API ويقارن بالبيانات', './verify.sh --only Audio # مجلد واحد بس', '```', '',
           'لو رقم اتغيّر على GitHub بعد تاريخ القياس، السكربت بيقولك **القيمة القديمة والقيمة الجديدة** ويخرج بكود فشل. '

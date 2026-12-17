@@ -84,9 +84,9 @@ pip install opencv-python
 | [opencv](https://github.com/opencv/opencv) | معالجة صور وفيديو بالكود | `Apache-2.0` · `LICENSE` | 2026-12-17 | 92082 |
 | [diffusers](https://github.com/huggingface/diffusers) | مكتبة موديلات انتشار ببايثون | `Apache-2.0` · `LICENSE` | 2026-12-17 | 35122 |
 | [upscayl](https://github.com/upscayl/upscayl) | تكبير الصور بواجهة جاهزة | `AGPL-3.0` · `LICENSE` | 2026-03-27 | 54475 |
-| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | تحويل ودفعات صور من سطر الأوامر | غير مصنّفة آليًا · `LICENSE` (ImageMagick License) | 2026-12-17 | 18108 |
+| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | تحويل ودفعات صور من سطر الأوامر | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (ImageMagick License) | 2026-12-17 | 18108 |
 | [libvips](https://github.com/libvips/libvips) | معالجة صور سريعة بذاكرة قليلة | `LGPL-2.1` · `LICENSE` | 2026-12-17 | 11899 |
-| [Pillow](https://github.com/python-pillow/Pillow) | قص وتحجيم وتحويل صيغ الصور | غير مصنّفة آليًا · `LICENSE` (The Python Imaging Library (PIL) is) | 2026-12-17 | 14088 |
+| [Pillow](https://github.com/python-pillow/Pillow) | قص وتحجيم وتحويل صيغ الصور | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (The Python Imaging Library (PIL) is) | 2026-12-17 | 14088 |
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | OCR الكلاسيكي السريع | `Apache-2.0` · `LICENSE` | 2026-12-16 | 77961 |
 | [sd-scripts](https://github.com/kohya-ss/sd-scripts) | تدريب LoRA وتخصيص موديلات الصور | `Apache-2.0` · `LICENSE.md` | 2026-11-23 | 7302 |
 

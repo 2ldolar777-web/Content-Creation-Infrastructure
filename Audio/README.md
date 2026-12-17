@@ -82,15 +82,15 @@ script.txt → TTS (Piper) → تنظيف (DeepFilterNet) → تفريغ للت�
 | [espeak-ng](https://github.com/espeak-ng/espeak-ng) | TTS خفيف جدًا للاختبار السريع | `GPL-3.0` · `COPYING` | 2026-12-15 | 7117 |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | تفريغ صوت لنص محليًا على المعالج | `MIT` · `LICENSE` | 2026-12-11 | 56208 |
 | [whisper](https://github.com/openai/whisper) | تفريغ صوت لنص (النسخة الأصلية) | `MIT` · `LICENSE` | 2026-08-31 | 114989 |
-| [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | تنظيف الصوت وإزالة الضوضاء | غير مصنّفة آليًا · `LICENSE` (License) | 2026-11-06 | 5238 |
+| [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | تنظيف الصوت وإزالة الضوضاء | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (License) | 2026-11-06 | 5238 |
 | [pedalboard](https://github.com/spotify/pedalboard) | معالجة صوت بالكود (فلتر/ضغط/تطبيع) | `GPL-3.0` · `LICENSE` | 2026-11-09 | 6569 |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | تفريغ أسرع بنفس الدقة | `MIT` · `LICENSE` | 2026-12-17 | 27573 |
 | [whisperX](https://github.com/m-bain/whisperX) | تفريغ بتوقيت كل كلمة وفصل المتحدثين | `BSD-2-Clause` · `LICENSE` | 2026-11-21 | 26903 |
 | [librosa](https://github.com/librosa/librosa) | تحليل صوت (نغمات وإيقاع وطيف) | `ISC` · `LICENSE.md` | 2026-12-14 | 10190 |
 | [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) | فصل الغنا عن الموسيقى (stems) | `MIT` · `LICENSE` | 2026-12-14 | 1567 |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | فصل المتحدثين عن بعض | `MIT` · `LICENSE` | 2026-12-03 | 10918 |
-| [fish-speech](https://github.com/fishaudio/fish-speech) | توليد صوت واستنساخ نبرة متعدد اللغات | غير مصنّفة آليًا · `LICENSE` (FISH AUDIO COMMUNITY LICENSE AGREEMENT) | 2026-10-29 | 34204 |
-| [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | واجهة جاهزة لفصل الغنا عن الموسيقى | غير مصنّفة آليًا · `LICENSE` (Ultimate Vocal Remover 6) | 2026-12-11 | 28068 |
+| [fish-speech](https://github.com/fishaudio/fish-speech) | توليد صوت واستنساخ نبرة متعدد اللغات | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (FISH AUDIO COMMUNITY LICENSE AGREEMENT) | 2026-10-29 | 34204 |
+| [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | واجهة جاهزة لفصل الغنا عن الموسيقى | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (Ultimate Vocal Remover 6) | 2026-12-11 | 28068 |
 | [silero-vad](https://github.com/snakers4/silero-vad) | اكتشاف الكلام وتقسيم الصوت | `MIT` · `LICENSE` | 2026-11-26 | 10923 |
 | [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) | تفريغ بتوقيتات دقيقة للكلمات | `AGPL-3.0` · `LICENSE` | 2026-09-28 | 2866 |
 

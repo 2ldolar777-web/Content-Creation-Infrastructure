@@ -73,12 +73,12 @@ pip install 'unstructured[all-docs]'
 | [firecrawl](https://github.com/firecrawl/firecrawl) | زحف ويب واستخراج بيانات منظمة | `AGPL-3.0` · `LICENSE` | 2026-12-17 | 221374 |
 | [trafilatura](https://github.com/adbar/trafilatura) | استخراج نص المقال من صفحة ويب | `Apache-2.0` · `LICENSE` | 2026-12-15 | 7349 |
 | [searxng](https://github.com/searxng/searxng) | محرك بحث تجمّعه وتشغّله بنفسك | `AGPL-3.0` · `LICENSE` | 2026-12-16 | 40607 |
-| [litellm](https://github.com/BerriAI/litellm) | واجهة واحدة لكل مزوّدي الموديلات | غير مصنّفة آليًا · `LICENSE` (Portions of this software are licensed as follows:) | 2026-12-17 | 65230 |
+| [litellm](https://github.com/BerriAI/litellm) | واجهة واحدة لكل مزوّدي الموديلات | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (Portions of this software are licensed as follows:) | 2026-12-17 | 65230 |
 | [crewAI](https://github.com/crewAIInc/crewAI) | تنسيق فريق وكلاء على مهمة واحدة | `MIT` · `LICENSE` | 2026-12-17 | 61993 |
 | [docling](https://github.com/docling-project/docling) | تحويل PDF ومستندات لبنية منظمة | `MIT` · `LICENSE` | 2026-12-16 | 72112 |
 | [langchain](https://github.com/langchain-ai/langchain) | بناء سلاسل أدوات وموديلات | `MIT` · `LICENSE` | 2026-12-17 | 150911 |
 | [llama_index](https://github.com/run-llama/llama_index) | فهرسة مستندات والبحث جواها | `MIT` · `LICENSE` | 2026-12-16 | 53285 |
-| [open-webui](https://github.com/open-webui/open-webui) | واجهة ويب للموديلات المحلية | غير مصنّفة آليًا · `LICENSE` (Open WebUI License) | 2026-12-17 | 161361 |
+| [open-webui](https://github.com/open-webui/open-webui) | واجهة ويب للموديلات المحلية | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE` (Open WebUI License) | 2026-12-17 | 161361 |
 | [gradio](https://github.com/gradio-app/gradio) | واجهة سريعة لأداة بايثون | `Apache-2.0` · `LICENSE` | 2026-12-15 | 44333 |
 | [streamlit](https://github.com/streamlit/streamlit) | لوحة أو واجهة بيانات ببايثون | `Apache-2.0` · `LICENSE` | 2026-12-17 | 46810 |
 | [reader](https://github.com/jina-ai/reader) | تحويل أي رابط لنص نظيف | `Apache-2.0` · `LICENSE` | 2026-12-01 | 12337 |
