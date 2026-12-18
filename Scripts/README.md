@@ -83,6 +83,6 @@ pip install 'unstructured[all-docs]'
 | [streamlit](https://github.com/streamlit/streamlit) | لوحة أو واجهة بيانات ببايثون | `Apache-2.0` · `LICENSE` | 2026-12-17 | 46810 |
 | [reader](https://github.com/jina-ai/reader) | تحويل أي رابط لنص نظيف | `Apache-2.0` · `LICENSE` | 2026-12-01 | 12337 |
 
-الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `./verify.sh --only Scripts`.
+الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `bash verify.sh --only Scripts`.
 
 <!-- END GENERATED:table -->

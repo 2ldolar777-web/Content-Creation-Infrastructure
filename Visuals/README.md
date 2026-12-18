@@ -90,6 +90,6 @@ pip install opencv-python
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | OCR الكلاسيكي السريع | `Apache-2.0` · `LICENSE` | 2026-12-16 | 77961 |
 | [sd-scripts](https://github.com/kohya-ss/sd-scripts) | تدريب LoRA وتخصيص موديلات الصور | `Apache-2.0` · `LICENSE.md` | 2026-11-23 | 7302 |
 
-الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `./verify.sh --only Visuals`.
+الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `bash verify.sh --only Visuals`.
 
 <!-- END GENERATED:table -->

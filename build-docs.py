@@ -75,7 +75,7 @@ def tools_md():
         for t in agpl:
             L.append(f"| [{t['repo'].split('/')[-1]}]({t['url']}) | `{t['license_spdx']}` · `{t['license_file']}` | {t['license_note_ar']} |")
     L += ['', '## تحقّق بنفسك', '',
-          '```bash', './verify.sh            # يقيس كل أداة تاني من GitHub API ويقارن بالبيانات', './verify.sh --only Audio # مجلد واحد بس', '```', '',
+          '```bash', 'bash verify.sh            # يقيس كل أداة تاني من GitHub API ويقارن بالبيانات', 'bash verify.sh --only Audio # مجلد واحد بس', '```', '',
           'لو رقم اتغيّر على GitHub بعد تاريخ القياس، السكربت بيقولك **القيمة القديمة والقيمة الجديدة** ويخرج بكود فشل. '
           'ده معناه إن البيانات عجزت عن الواقع، مش إن السكربت بايظ.', '']
     return '\n'.join(L)
@@ -111,6 +111,6 @@ inject('README.md', 'stats', '\n'.join(stats))
 
 for cat in CATS:
     body = '\n'.join(['', '## كل أدوات المجلد (مولّد من `data/tools.json`)', '', table(cat), '',
-                      'الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `./verify.sh --only ' + cat + '`.', ''])
+                      'الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `bash verify.sh --only ' + cat + '`.', ''])
     inject(f'{cat}/README.md', 'table', body)
 print('injected tables into READMEs')

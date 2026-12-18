@@ -94,6 +94,6 @@ script.txt → TTS (Piper) → تنظيف (DeepFilterNet) → تفريغ للت�
 | [silero-vad](https://github.com/snakers4/silero-vad) | اكتشاف الكلام وتقسيم الصوت | `MIT` · `LICENSE` | 2026-11-26 | 10923 |
 | [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) | تفريغ بتوقيتات دقيقة للكلمات | `AGPL-3.0` · `LICENSE` | 2026-09-28 | 2866 |
 
-الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `./verify.sh --only Audio`.
+الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `bash verify.sh --only Audio`.
 
 <!-- END GENERATED:table -->

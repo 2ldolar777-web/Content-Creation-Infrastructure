@@ -23,7 +23,7 @@
 # ٢) أعِد توليد التوثيق من البيانات
 python3 build-docs.py
 # ٣) تحقق من الكل
-./verify.sh
+bash verify.sh
 # ٤) ارفع على فرع review/... وافتح PR
 ```
 

@@ -30,4 +30,4 @@
 1. قِس الأداة من GitHub API.
 2. اكتب صفها في `tools.json` بالحقول فوق.
 3. `python3 build-docs.py` — يعيد توليد `TOOLS.md` وجداول الـREADMEs.
-4. `./verify.sh` — يتأكد إن كل صف لسه مطابق للواقع.
+4. `bash verify.sh` — يتأكد إن كل صف لسه مطابق للواقع.

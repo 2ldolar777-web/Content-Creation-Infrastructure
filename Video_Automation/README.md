@@ -90,6 +90,6 @@ voice.wav + images/ → MoviePy أو FFmpeg → video.mp4 → ترجمة (Argos)
 | [MediaInfo](https://github.com/MediaArea/MediaInfo) | قراءة بيانات أي ملف فيديو | `BSD-2-Clause` · `LICENSE` | 2026-12-17 | 2100 |
 | [mpv](https://github.com/mpv-player/mpv) | مشغّل فيديو دقيق للمراجعة | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE.GPL` (GNU GENERAL PUBLIC LICENSE) | 2026-12-16 | 38646 |
 
-الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `./verify.sh --only Video_Automation`.
+الأرقام فوق مقيسة من GitHub API، ومفيش رقم مكتوب بإيد. للتحقق: `bash verify.sh --only Video_Automation`.
 
 <!-- END GENERATED:table -->
