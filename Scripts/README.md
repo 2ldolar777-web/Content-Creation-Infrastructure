@@ -62,7 +62,7 @@ pip install 'unstructured[all-docs]'
 
 **١٨ أداة** — كلها مقيسة من GitHub API في `2026-12-17T20:19:37Z`.
 
-| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |
+| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت (حتى `verified_at`) | ★ |
 |---|---|---|---|---|
 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | بحث عميق على الويب ويرجّع تقرير بمصادره | `Apache-2.0` · `LICENSE` | 2026-12-16 | 31217 |
 | [ollama](https://github.com/ollama/ollama) | تشغيل موديلات LLM محليًا بدون مفتاح ولا إنترنت | `MIT` · `LICENSE` | 2026-12-17 | 190511 |

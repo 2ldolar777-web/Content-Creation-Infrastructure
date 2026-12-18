@@ -40,7 +40,7 @@ def row(t):
 def table(cat):
     items = [t for t in data['tools'] if t['category'] == cat]
     out = [f'**{ar(len(items))} أداة** — كلها مقيسة من GitHub API في `{data["measured_at"]}`.', '',
-           '| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |',
+           '| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت (حتى `verified_at`) | ★ |',
            '|---|---|---|---|---|']
     out += [row(t) for t in items]
     return '\n'.join(out)

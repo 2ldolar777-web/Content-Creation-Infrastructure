@@ -73,7 +73,7 @@ pip install opencv-python
 
 **١٤ أداة** — كلها مقيسة من GitHub API في `2026-12-17T20:19:37Z`.
 
-| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |
+| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت (حتى `verified_at`) | ★ |
 |---|---|---|---|---|
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | توليد صور بمخططات (الأقوى والمجاني) | `GPL-3.0` · `LICENSE` | 2026-12-17 | 151758 |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | توليد وتعديل صور بواجهة أسهل | `Apache-2.0` · `LICENSE` | 2026-12-17 | 29372 |

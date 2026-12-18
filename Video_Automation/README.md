@@ -69,7 +69,7 @@ voice.wav + images/ → MoviePy أو FFmpeg → video.mp4 → ترجمة (Argos)
 
 **١٨ أداة** — كلها مقيسة من GitHub API في `2026-12-17T20:19:37Z`.
 
-| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |
+| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت (حتى `verified_at`) | ★ |
 |---|---|---|---|---|
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | قص ودمج وضغط وحرق ترجمة | ملف رخصة موجود · معرّف SPDX غير متحقق · `LICENSE.md` (License) | 2026-12-17 | 69734 |
 | [moviepy](https://github.com/Zulko/moviepy) | مونتاج بالكود ببايثون | `MIT` · `LICENCE.txt` | 2026-08-26 | 15335 |

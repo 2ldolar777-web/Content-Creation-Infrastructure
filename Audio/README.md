@@ -75,7 +75,7 @@ script.txt → TTS (Piper) → تنظيف (DeepFilterNet) → تفريغ للت�
 
 **١٦ أداة** — كلها مقيسة من GitHub API في `2026-12-17T20:19:37Z`.
 
-| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت | ★ |
+| الأداة | بتعمل إيه | الرخصة · ملفها | آخر كوميت (حتى `verified_at`) | ★ |
 |---|---|---|---|---|
 | [piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) | تحويل نص لصوت بشري محليًا وبسرعة | `GPL-3.0` · `COPYING` | 2026-12-17 | 6658 |
 | [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | TTS وتفريغ صوت بدون إنترنت | `Apache-2.0` · `LICENSE` | 2026-12-17 | 16692 |
